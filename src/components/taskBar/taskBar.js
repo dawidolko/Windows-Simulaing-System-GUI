@@ -3,6 +3,7 @@ import React from "react";
 import { useSelector } from "react-redux";
 import ClockComponent from "../base/clockComponent";
 import TaskBarIcon from "./taskBar-Icon";
+import NavSupport from "../base/support/NavSupport";
 
 function Taskbar(props) {
 	const settings = useSelector((state) => state.settingsState);
@@ -42,6 +43,9 @@ function Taskbar(props) {
 				</div>
 			</div>
 			<div className="uk-position-right uk-flex">
+				<div className="taskbar-support">
+					<NavSupport />
+				</div>
 				<div>
 					{settings.wifiEnabled && (
 						<IconButton

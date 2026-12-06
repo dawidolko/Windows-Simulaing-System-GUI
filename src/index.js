@@ -9,7 +9,6 @@ import "uikit/dist/css/uikit.min.css";
 import "uikit/dist/js/uikit.min.js";
 import "uikit/dist/js/uikit-icons.min";
 import { registerAppIcons } from "./fluentIcons";
-import * as serviceWorker from "./serviceWorker";
 
 registerAppIcons();
 /*
@@ -27,5 +26,4 @@ const mount = () =>
 if (document.hidden) mount();
 else requestAnimationFrame(() => setTimeout(mount));
 
-serviceWorker.unregister();
 reportWebVitals();

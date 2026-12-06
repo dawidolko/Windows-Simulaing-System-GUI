@@ -65,6 +65,10 @@
       body .a11yp__panel {
         max-height: calc(100vh - 132px);
       }
+      /* The support button keeps its place above the panel button. */
+      body .supb--lifted {
+        bottom: 116px;
+      }
       @media (prefers-reduced-motion: reduce) {
         *,
         *::before,
@@ -77,6 +81,8 @@
       }
     </style>
     <script src="/a11y/a11y-panel.js" data-accent="#0067c0" data-position="right" defer></script>
+    <script src="/pwa.js" defer></script>
+    <script src="/support/support-button.js" data-position="right" defer></script>
   </head>
   <body>
     <main>
