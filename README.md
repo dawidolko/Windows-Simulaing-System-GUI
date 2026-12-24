@@ -14,7 +14,6 @@ Underneath it is an ordinary React single-page application; the operating system
 
 ![React](https://img.shields.io/badge/React-17-61DAFB?logo=react&logoColor=black)
 ![Fluent UI](https://img.shields.io/badge/Fluent%20UI-8-0078D4?logo=microsoft&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-backend-FFCA28?logo=firebase&logoColor=black)
 ![EmailJS](https://img.shields.io/badge/EmailJS-contact%20form-FF7F50)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
@@ -29,7 +28,6 @@ Underneath it is an ordinary React single-page application; the operating system
 - **Fluent UI for the controls** — Microsoft's own design system, so buttons and dialogs match the system being imitated.
 - **A rich-text note app** — Quill runs inside one of the windows, so the desktop has something to actually do.
 - **A contact form without a backend** — EmailJS sends the message straight from the browser.
-- **Firebase for shared state** — what needs to persist, persists.
 - **Time zone aware** — moment-timezone drives the clock in the system tray.
 
 ---
@@ -50,7 +48,6 @@ Underneath it is an ordinary React single-page application; the operating system
 | **React** | 17 | The application and the window manager. |
 | **Fluent UI** | 8 | Windows-native controls and theming. |
 | **Quill** | 1.3 | The rich-text editor app. |
-| **Firebase** | 8 | Persistence. |
 | **EmailJS** | 2.6 | The contact form. |
 | **moment-timezone** | 0.5 | The taskbar clock. |
 | **Sass** | — | Styling beyond the Fluent theme. |
