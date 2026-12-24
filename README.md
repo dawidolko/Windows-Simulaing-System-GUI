@@ -4,7 +4,7 @@
 
 # Windows Desktop Portfolio
 
-> 🪟 **A portfolio that boots** — a Windows 10 desktop rebuilt in React, with draggable windows, a start menu and real apps inside it
+> **A portfolio that boots** — a Windows 10 desktop rebuilt in React, with draggable windows, a start menu and real apps inside it
 
 **Based on [Portfolio_OS_Theme](https://github.com/srinibasbiswal/Portfolio_OS_Theme) by [Srinibas Biswal](https://github.com/srinibasbiswal), MIT licence.** Not affiliated with Microsoft; this is an interface imitation for portfolio purposes.
 
@@ -17,31 +17,25 @@ Underneath it is an ordinary React single-page application; the operating system
 ![EmailJS](https://img.shields.io/badge/EmailJS-contact%20form-FF7F50)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-**[Live site](https://windows.dawidolko.pl/)** · [Screenshots](#️-screenshots) · [Getting started](#-getting-started)
+**[Live site](https://windows.dawidolko.pl/)** · [Screenshots](#screenshots) · [Getting started](#getting-started)
 
----
+## Features
 
-## 🎯 Key Features
+- **Windows that behave like windows**: drag, focus, stack and close, with z-order handled properly rather than faked with a modal.
+- **A working start menu**: applications launch from it, exactly where a Windows user reaches for them.
+- **Fluent UI for the controls**: Microsoft's own design system, so buttons and dialogs match the system being imitated.
+- **A rich-text note app**: Quill runs inside one of the windows, so the desktop has something to actually do.
+- **A contact form without a backend**: EmailJS sends the message straight from the browser.
+- **Time zone aware**: moment-timezone drives the clock in the system tray.
 
-- **Windows that behave like windows** — drag, focus, stack and close, with z-order handled properly rather than faked with a modal.
-- **A working start menu** — applications launch from it, exactly where a Windows user reaches for them.
-- **Fluent UI for the controls** — Microsoft's own design system, so buttons and dialogs match the system being imitated.
-- **A rich-text note app** — Quill runs inside one of the windows, so the desktop has something to actually do.
-- **A contact form without a backend** — EmailJS sends the message straight from the browser.
-- **Time zone aware** — moment-timezone drives the clock in the system tray.
-
----
-
-## 🖼️ Screenshots
+## Screenshots
 
 <p align="center">
   <img src="docs/readme/desktop.webp" alt="Windows Desktop Portfolio on a desktop screen" width="74%">
   <img src="docs/readme/mobile.webp" alt="Windows Desktop Portfolio on a phone" width="22%">
 </p>
 
----
-
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Technology | Version | Role |
 | --- | --- | --- |
@@ -52,9 +46,7 @@ Underneath it is an ordinary React single-page application; the operating system
 | **moment-timezone** | 0.5 | The taskbar clock. |
 | **Sass** | — | Styling beyond the Fluent theme. |
 
----
-
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -81,9 +73,7 @@ npm start       # development server at http://localhost:3000
 npm run build   # production build into build/
 ```
 
----
-
-## 📁 Project Structure
+## Project Structure
 
 ```
 Windows-Simulaing-System-GUI/
@@ -96,9 +86,7 @@ Windows-Simulaing-System-GUI/
     └── index.scss       # theme on top of Fluent
 ```
 
----
-
-## 🖥️ The Family
+## The Family
 
 This is one of four desktop-simulator portfolios, each built on a different stack:
 
@@ -109,22 +97,20 @@ This is one of four desktop-simulator portfolios, each built on a different stac
 | macOS | React + TypeScript + Vite | [macos.dawidolko.pl](https://macos.dawidolko.pl) |
 | Deepin Linux | Vue 2 + Vuetify | [linux.dawidolko.pl](https://linux.dawidolko.pl) |
 
----
-
-## ♿ Accessibility
+## Accessibility
 
 An accessibility panel in the corner of every page changes text size, contrast, font and motion, and remembers the choice on the device. It sits on top of the markup and does not replace accessible markup.
 
----
+## Support
 
-## 📄 License
+If Windows Desktop Portfolio was useful to you, you can support further work through [GitHub Sponsors](https://github.com/sponsors/dawidolko) or [Buy Coffee](https://buycoffee.to/dawidolko).
+
+## License
 
 MIT. Copyright (c) 2020 [Srinibas Biswal](https://github.com/srinibasbiswal) and Copyright (c) 2024 [Dawid Olko](https://dawidolko.pl), see [LICENSE](LICENSE). Icons and images keep their own terms, listed in [CREDITS.md](CREDITS.md).
 
----
+## Author
 
-## 👨‍💻 Author
+**Dawid Olko**, Fullstack / AI Developer
 
-**Dawid Olko** · Fullstack / AI Developer
-
-[Portfolio](https://olkodawid.dawidolko.pl) · [CV](https://cv.dawidolko.pl) · [LinkedIn](https://www.linkedin.com/in/dawidolko/) · [GitHub](https://github.com/dawidolko)
+[Website](https://dawidolko.pl) · [Portfolio](https://olkodawid.dawidolko.pl) · [CV](https://cv.dawidolko.pl) · [LinkedIn](https://www.linkedin.com/in/dawidolko/) · [GitHub](https://github.com/dawidolko)
