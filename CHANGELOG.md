@@ -4,6 +4,8 @@ What changed for the people who use the project. Versions follow [SemVer](https:
 
 ## Unreleased
 
+- Shared links have a new picture: the page itself above a band with the logo, the name and the address.
+
 ## 2.1 (2026-12-07)
 
 The Windows desktop simulator becomes an installable app with support links, gets an accessibility panel and restores the upstream notice.
