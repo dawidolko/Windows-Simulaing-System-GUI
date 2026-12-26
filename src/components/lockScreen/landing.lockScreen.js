@@ -1,3 +1,4 @@
+/* The lock screen with the time and the date. */
 import React from "react";
 import Clock from "react-live-clock";
 import { Icon } from "@fluentui/react";
@@ -6,7 +7,6 @@ import "./lockScreen.scss";
 function LockWallpaperScreen() {
 	return (
 		<div className="screenHeight">
-			{/* LockScreenIcons */}
 			<div className="uk-position-top-center uk-overlay uk-flex uk-flex-column">
 				<div className="font-color-white uk-text-meta">
 					<p className="uk-text-lead font-color-white">
@@ -15,7 +15,6 @@ function LockWallpaperScreen() {
 				</div>
 			</div>
 
-			{/* LockScreen Clock */}
 			<div className="uk-position-bottom-left uk-overlay uk-flex uk-flex-column">
 				<p className="uk-heading-large uk-margin-remove-bottom font-color-white ">
 					<Clock ticking={true} />
@@ -25,7 +24,6 @@ function LockWallpaperScreen() {
 				</p>
 			</div>
 
-			{/* LockScreenIcons */}
 			<div className="uk-position-bottom-right uk-overlay uk-flex uk-flex-column">
 				<div className="font-color-white uk-text-lead">
 					<Icon iconName="WifiEthernet" />

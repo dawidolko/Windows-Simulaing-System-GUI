@@ -1,4 +1,8 @@
 <!doctype html>
+<!-- The page of the Windows desktop and the template of its build.
+     .boot-screen: The lock screen is painted here, so the first view does not wait for the bundle.
+     The taskbar is 40px tall and spans the bottom edge, so the panel sits above it.
+     The support button keeps its place above the panel button. -->
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -40,7 +44,6 @@
         clip-path: inset(50%);
         white-space: nowrap;
       }
-      /* The lock screen is painted here, so the first view does not wait for the bundle. */
       .boot-screen {
         height: 100vh;
         padding-top: 30px;
@@ -58,14 +61,12 @@
         line-height: 1.2;
         text-align: left;
       }
-      /* The taskbar is 40px tall and spans the bottom edge, so the panel sits above it. */
       body .a11yp {
         bottom: 56px;
       }
       body .a11yp__panel {
         max-height: calc(100vh - 132px);
       }
-      /* The support button keeps its place above the panel button. */
       body .supb--lifted {
         bottom: 116px;
       }

@@ -1,7 +1,8 @@
+/* Styles of the application windows. */
+
 @import "../../theme/variables";
 
 .app-component {
-	// display: inline-block !important;
 	height: 80% !important;
 	width: 80% !important;
 }
@@ -34,7 +35,6 @@
 }
 
 .maximized {
-	// margin-left: -10% !important;
 	width: 100% !important;
 	height: calc(100% - 40px) !important;
 }

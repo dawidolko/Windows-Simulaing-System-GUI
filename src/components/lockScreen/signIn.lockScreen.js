@@ -1,3 +1,4 @@
+/* The sign-in view of the lock screen. */
 import React from "react";
 import "./lockScreen.scss";
 import { setSystemState } from "../../utils/actions/system.action";
@@ -14,7 +15,6 @@ function SignInScreen() {
 
   return (
     <div className="screenHeight SignInOverlay">
-      {/* Sign In Form */}
       <div className="uk-position-center uk-overlay uk-text-center">
         <div>
           <img
@@ -45,14 +45,12 @@ function SignInScreen() {
         </div>
       </div>
 
-      {/* LockScreenIcons */}
       <div className="uk-position-bottom-right uk-overlay uk-flex uk-flex-column">
         <div className="font-color-white uk-text-lead">
           <Icon iconName="WifiEthernet" />
         </div>
       </div>
 
-      {/* Social Links */}
       <div className="uk-position-bottom-left uk-overlay uk-flex uk-flex-column">
         <SocialBlock />
       </div>

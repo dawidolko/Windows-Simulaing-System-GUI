@@ -1,3 +1,4 @@
+/* The action centre of the taskbar. */
 import { Icon } from "@fluentui/react";
 import React from "react";
 import { useSelector } from "react-redux";
@@ -21,7 +22,6 @@ function ActionCenter() {
 					<JIOSaavn />
 				</div>
 				<div className="uk-position-bottom uk-flex uk-margin-medium-bottom">
-					{/* Wifi Button */}
 					<div
 						className={
 							"uk-card uk-card-default uk-width-1-3 action-center-btn uk-margin-small-right" +
@@ -49,7 +49,6 @@ function ActionCenter() {
 						</span>
 					</div>
 
-					{/* Mute Button */}
 					<div
 						className={
 							"uk-card uk-card-default uk-width-1-3 action-center-btn uk-margin-small-right" +
@@ -77,7 +76,6 @@ function ActionCenter() {
 						</span>
 					</div>
 
-					{/* Airplane Mode */}
 					<div
 						className={
 							"uk-card uk-card-default uk-width-1-3 action-center-btn uk-margin-small-right" +
@@ -107,7 +105,6 @@ function ActionCenter() {
 						</span>
 					</div>
 
-					{/* Settings */}
 					<div className="uk-card uk-card-default uk-width-1-3 action-center-btn uk-margin-small-right">
 						<Icon
 							iconName="Settings"

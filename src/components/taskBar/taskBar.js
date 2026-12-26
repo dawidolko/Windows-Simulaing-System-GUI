@@ -1,3 +1,4 @@
+/* The taskbar of the desktop. */
 import { IconButton } from "@fluentui/react";
 import React from "react";
 import { useSelector } from "react-redux";
@@ -29,12 +30,6 @@ function Taskbar(props) {
 						ariaLabel="Search"
 						className="uk-height-1-1 taskbar-icon"
 					/>
-					{/* <IconButton
-						iconProps={{ iconName: "DelveAnalytics" }}
-						title="Cortana"
-						ariaLabel="Cortana"
-						className="uk-height-1-1 taskbar-icon"
-					/> */}
 				</div>
 				<div className="uk-flex">
 					{props.onTaskbarApps.map((app, index) => {

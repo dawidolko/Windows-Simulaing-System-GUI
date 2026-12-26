@@ -2,6 +2,8 @@
  * Support entry in the taskbar tray: a heart that opens the support panel
  * upwards, like the other tray flyouts. The label stays for screen readers
  * only, since tray icons carry no text.
+ * @media (max-width: 600px): On narrow screens the flyout spans the width above the taskbar instead of
+ * leaving the screen.
  */
 .taskbar-support {
   --nsup-fg: #ffffff;
@@ -241,7 +243,6 @@
   }
 }
 
-/* On narrow screens the flyout spans the width above the taskbar instead of leaving the screen. */
 @media (max-width: 600px) {
   .taskbar-support .nsup .nsup__panel {
     position: fixed;

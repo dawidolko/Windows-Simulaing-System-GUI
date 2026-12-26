@@ -1,3 +1,6 @@
+/* Entry point: the store and the desktop, mounted in the page.
+   mount: Waiting one frame lets the HTML in the first response paint before the application replaces it. A
+   tab opened in the background has no frames, so it mounts at once. */
 import "./fabricConfig";
 import React from "react";
 import ReactDOM from "react-dom";
@@ -11,10 +14,6 @@ import "uikit/dist/js/uikit-icons.min";
 import { registerAppIcons } from "./fluentIcons";
 
 registerAppIcons();
-/*
-  Waiting one frame lets the HTML in the first response paint before the application
-  replaces it. A tab opened in the background has no frames, so it mounts at once.
-*/
 const mount = () =>
 	ReactDOM.render(
 		<React.StrictMode>

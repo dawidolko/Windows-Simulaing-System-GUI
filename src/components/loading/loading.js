@@ -1,8 +1,8 @@
+/* The loading screen, after https://codepen.io/Mobius1/pen/aNVyzp. */
 import React from "react";
 import "./loading.scss";
 
 function Loading() {
-	// https://codepen.io/Mobius1/pen/aNVyzp
 	return (
 		<div className="screenHeight uk-background-primary">
 			<div className="wrapper uk-position-center uk-text-center">
